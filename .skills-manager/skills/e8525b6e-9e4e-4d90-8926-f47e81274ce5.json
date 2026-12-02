@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e8525b6e-9e4e-4d90-8926-f47e81274ce5",
+  "path": "last30days-2",
+  "path_key": "last30days-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

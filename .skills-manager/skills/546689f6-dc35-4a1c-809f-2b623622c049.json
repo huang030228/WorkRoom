@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "546689f6-dc35-4a1c-809f-2b623622c049",
+  "path": "email-drafter-2",
+  "path_key": "email-drafter-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

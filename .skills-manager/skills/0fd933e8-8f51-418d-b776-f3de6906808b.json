@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0fd933e8-8f51-418d-b776-f3de6906808b",
+  "path": "cost-aware-llm-pipeline-2",
+  "path_key": "cost-aware-llm-pipeline-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

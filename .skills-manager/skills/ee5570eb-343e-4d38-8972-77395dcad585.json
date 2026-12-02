@@ -11,7 +11,7 @@
   "source": {
     "type": "skillssh",
     "ref": "langchain-ai/langchain-skills/deep-agents-memory",
-    "subpath": "config\\skills\\deep-agents-memory",
+    "subpath": "skills\\.legacy\\deep-agents-memory",
     "branch": null
   }
 }

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "69e44246-4ac1-44bd-a27b-d226cfc90e8a",
+  "path": "skill-creator-2",
+  "path_key": "skill-creator-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "471efa0b-2a71-40ad-ace5-ecd487a40970",
+  "path": "ai-image-generation-3",
+  "path_key": "ai-image-generation-3",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "magentosh/superpowers/ai-image-generation",
+    "subpath": "tools\\image\\ai-image-generation",
+    "branch": null
+  }
+}

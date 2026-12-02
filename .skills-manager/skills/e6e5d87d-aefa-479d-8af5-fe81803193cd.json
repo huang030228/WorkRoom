@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e6e5d87d-aefa-479d-8af5-fe81803193cd",
+  "path": "ai-avatar-video-2",
+  "path_key": "ai-avatar-video-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "magentosh/superpowers/ai-avatar-video",
+    "subpath": "tools\\video\\ai-avatar-video",
+    "branch": null
+  }
+}
